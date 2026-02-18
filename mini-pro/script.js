@@ -10,7 +10,12 @@ function changeColor() {
 }
 
 function showInfo() {
+    let info = document.querySelector(".info");
 
-    alert("Student from Computer Science Department");
+    if (info.style.display === "none") {
+        info.style.display = "block";
+    } else {
+        info.style.display = "none";
+    }
 
 }
